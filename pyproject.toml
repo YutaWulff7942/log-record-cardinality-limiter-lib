@@ -1,0 +1,14 @@
+[project]
+name = "log-record-cardinality-limiter-lib"
+version = "0.1.0"
+description = "Limits log attribute cardinality by dropping or bucketing new key-value pairs."
+requires-python = ">=3.10"
+dependencies = []
+readme = "README.md"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
